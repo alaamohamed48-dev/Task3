@@ -1,0 +1,35 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #243b55;
+    font-weight: bold;
+}
+
+h3 {
+    color: #243b55;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.form-control {
+    padding: 10px;
+}
+
+.btn {
+    padding: 12px;
+    font-weight: bold;
+}
+
+#studentsList {
+    line-height: 2;
+}
+
+#finalReport {
+    line-height: 2;
+}
